@@ -1,0 +1,19 @@
+{
+  "page": "/notes/7/edit",
+  "tools": {
+    "save-note": {
+      "form_id": "save",
+      "action": "/notes/7/edit",
+      "method": "post",
+      "fields": ["title", "body"],
+      "autosubmit": false
+    },
+    "archive-note": {
+      "form_id": "archive",
+      "action": "/notes/7/archive",
+      "method": "post",
+      "fields": [],
+      "autosubmit": false
+    }
+  }
+}
